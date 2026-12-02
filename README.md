@@ -31,7 +31,7 @@ The RK4 solver was checked against the analytical free-vibration solution (under
 | 0.7  | 38.2 | 31.0 | 0.44 |
 | 1.0  | 40.9 | 38.9 | 0.41 |
 
-![Response](results/response.png)
+![Response](response.png)
 
 **Observations**
 - Low damping (`zeta = 0.1`) keeps oscillating long after the bump.
